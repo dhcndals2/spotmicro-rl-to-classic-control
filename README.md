@@ -4,7 +4,18 @@
 
 Velocity-tracking locomotion for a small servo-driven SpotMicro quadruped trained in IsaacLab. The RL policy did not transfer to the real robot, so the final robot walked with a classic gait controller.
 
-> 영상과 전통 제어 코드 추가 예정
+## 🎬 영상
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://youtu.be/OLqVP53Pvm0"><img src="https://img.youtube.com/vi/OLqVP53Pvm0/hqdefault.jpg" width="100%" alt="기구학 기반 리듬 보행 (전통 제어, 실기)"></a><br>기구학 기반 리듬 보행 (전통 제어, 실기)</td>
+<td align="center" width="50%"><a href="https://youtu.be/Rlxua2wxdw0"><img src="https://img.youtube.com/vi/Rlxua2wxdw0/hqdefault.jpg" width="100%" alt="강화학습 정책 sim2real 시도"></a><br>강화학습 정책 sim2real 시도</td>
+</tr>
+</table>
+
+<sub>썸네일을 누르면 YouTube에서 재생됩니다.</sub>
+
+> 전통 제어 코드 추가 예정
 
 ## 진행 과정
 
